@@ -55,17 +55,17 @@ def trilha(dur):
         pad = sum(np.sin(2 * np.pi * midi(m - 12) * tt + j) + .5 * np.sin(2 * np.pi * midi(m - 12) * 1.003 * tt) for j, m in enumerate(ac[:3]))
         pe = np.minimum(1, tt / 0.8) * np.minimum(1, (bar * 1.1 - tt) / 0.5)
         seg = 0.05 * pad * pe
-        out[k:k + n] += seg[: len(out) - k]
+        if k < len(out): out[k:k + n] += seg[: len(out) - k]
         # baixo
         for b in (0, 2):
             kb = int((t + b * beat) * SR)
             s = 0.22 * nota(midi(raiz), beat * 1.8, a=0.02, d=0.9, harm=(1, .15))
-            out[kb:kb + len(s)] += s[: len(out) - kb]
+            if kb < len(out): out[kb:kb + len(s)] += s[: len(out) - kb]
         # arpejo em colcheias
         for j, idx in enumerate(arp):
             ka = int((t + j * beat / 2) * SR)
             s = 0.09 * nota(midi(ac[idx]), 1.2, a=0.004, d=0.45)
-            out[ka:ka + len(s)] += s[: len(out) - ka]
+            if ka < len(out): out[ka:ka + len(s)] += s[: len(out) - ka]
         t += bar; i += 1
     out = lp(out, 3200)[: int(dur * SR)]
     fi, fo = int(1.2 * SR), int(2.5 * SR)
