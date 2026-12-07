@@ -1,7 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel1_desenho.mp3 _audios/s4_reel1_desenho.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel1_desenho.json _audios/s4_reel1_desenho.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel2_famoso-falso.mp3 _audios/s4_reel2_famoso-falso.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel2_famoso-falso.json _audios/s4_reel2_famoso-falso.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel3_natal.mp3 _audios/s4_reel3_natal.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s4_reel3_natal.json _audios/s4_reel3_natal.json
-
