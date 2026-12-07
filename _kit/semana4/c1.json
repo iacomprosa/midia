@@ -1,0 +1,9 @@
+{"title":"IA com Prosa — Usar a IA do WhatsApp custa dinheiro?","slides":[
+{"center":true,"blocks":[{"type":"heading","text":"Usar a IA do WhatsApp\n*custa dinheiro?*","size":36},{"type":"para","text":"Para o uso do dia a dia, não. Arraste para o lado e veja."}]},
+{"blocks":[{"type":"heading","text":"Conversar é\n*de graça*"},{"type":"para","text":"Fazer uma pergunta, pedir uma receita ou um desenho não gera cobrança."},{"type":"chat","q":"Me dá uma receita de pudim?","a":"Claro! Você vai precisar de leite condensado, leite e ovos..."}]},
+{"blocks":[{"type":"heading","text":"Existe\n*plano pago?*"},{"type":"para","text":"Existe, para quem quer usar muito mais."},{"type":"closing","text":"É *opcional*. Ninguém é obrigado."}]},
+{"blocks":[{"type":"heading","text":"O que ensinamos\n*não exige plano*"},{"type":"para","text":"Tudo o que este perfil mostra foi pensado para o uso gratuito."},{"type":"cards","items":[{"icon":"check","title":"Sem assinatura","sub":"Use do jeito que já está no seu celular."}]}]},
+{"blocks":[{"type":"heading","text":"Você decide\n*se usa*"},{"type":"para","text":"Usar a inteligência artificial é opcional."},{"type":"closing","text":"Não quer? É só *não abrir a conversa*."}]},
+{"blocks":[{"type":"heading","text":"Cartão não entra\n*na conversa*"},{"type":"para","text":"Número de cartão, senha e dados do banco não se escrevem ali."},{"type":"cards","items":[{"icon":"shield_card","title":"Na dúvida?","sub":"Chame alguém de confiança."}]}]},
+{"center":true,"blocks":[{"type":"heading","text":"Conversar com a IA\n*não custa nada*","size":34},{"type":"para","text":"Plano pago é escolha sua."},{"type":"cta","text":"Salve este post para ler de novo"},{"type":"closing","text":"Uma coisa por vez. *No seu ritmo.*"}]}
+]}

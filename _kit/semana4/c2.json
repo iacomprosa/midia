@@ -1,0 +1,9 @@
+{"title":"IA com Prosa — O que é alucinação da IA?","slides":[
+{"center":true,"blocks":[{"type":"heading","text":"O que é\n*\"alucinação\"* da IA?","size":36},{"type":"para","text":"Uma palavra de tecnologia que assusta à toa. Arraste para o lado."}]},
+{"blocks":[{"type":"heading","text":"É quando\n*a IA inventa*"},{"type":"para","text":"Ela responde com toda a certeza, mas a informação está errada."},{"type":"chat","q":"Quando é o feriado de amanhã?","a":"Amanhã é feriado nacional de São Pedro!"}]},
+{"blocks":[{"type":"heading","text":"Não é\n*por mal*"},{"type":"para","text":"Ela monta a resposta juntando palavras. Às vezes, junta errado."},{"type":"closing","text":"Ela *não sabe* que errou."}]},
+{"blocks":[{"type":"heading","text":"O que vale\n*conferir sempre*"},{"type":"grid","items":[{"icon":"alert","title":"Data"},{"icon":"bag","title":"Valor"},{"icon":"book","title":"Documento"},{"icon":"mail","title":"Notícia"}]}]},
+{"blocks":[{"type":"heading","text":"Como\n*conferir*"},{"type":"para","text":"Procure a mesma informação em uma fonte oficial."},{"type":"cards","items":[{"icon":"shield_check","title":"Ou pergunte","sub":"a alguém de confiança."}]}]},
+{"blocks":[{"type":"heading","text":"Para que\n*ela é boa*"},{"type":"para","text":"Ideia, rascunho, receita e explicação."},{"type":"closing","text":"Assunto sério? *Confira antes de decidir.*"}]},
+{"center":true,"blocks":[{"type":"heading","text":"Ouviu \"alucinação\"?\n*Pense \"invenção\".*","size":32},{"type":"para","text":"A IA ajuda bastante, mas também erra."},{"type":"cta","text":"Salve este post para lembrar"},{"type":"closing","text":"Uma coisa por vez. *No seu ritmo.*"}]}
+]}
