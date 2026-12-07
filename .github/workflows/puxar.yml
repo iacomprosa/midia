@@ -1,0 +1,29 @@
+# Baixa arquivos listados em _pedidos/*.txt (uma linha: URL<espaço>caminho_no_repo) e grava no repositório.
+# Usado pela produção automática do @iacomprosa para trazer narrações do Supabase (bucket publicos/audios).
+name: puxar
+on:
+  push:
+    paths: ["_pedidos/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  puxar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: baixar
+        run: |
+          shopt -s nullglob
+          for f in _pedidos/*.txt; do
+            while read -r url dest; do
+              [ -z "$url" ] && continue
+              case "$url" in https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/*) ;; *) echo "ignorado: $url"; continue;; esac
+              mkdir -p "$(dirname "$dest")"; curl -fsSL "$url" -o "$dest" && echo "ok $dest"
+            done < "$f"
+            git rm -q "$f"
+          done
+      - name: gravar
+        run: |
+          git config user.name "iacomprosa-bot"; git config user.email "actions@users.noreply.github.com"
+          git add -A; git diff --cached --quiet || git commit -m "puxar: arquivos pedidos" && git push
