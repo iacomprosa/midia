@@ -1,0 +1,3 @@
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s5_reel1_mais-simples.mp3 _audios/s5_reel1_mais-simples.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s5_reel2_amor-falso.mp3 _audios/s5_reel2_amor-falso.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s5_reel3_brincadeiras.mp3 _audios/s5_reel3_brincadeiras.mp3
