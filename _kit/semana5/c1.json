@@ -1,0 +1,9 @@
+{"title":"IA com Prosa — O que é chatbot?","slides":[
+{"center":true,"blocks":[{"type":"heading","text":"O que é\n*\"chatbot\"?*","size":38},{"type":"para","text":"Uma palavra que aparece muito. Arraste para o lado."}]},
+{"blocks":[{"type":"heading","text":"Chat\n*+ bot*"},{"type":"para","text":"Chat é conversa. Bot vem de robô."},{"type":"closing","text":"Quer dizer: *robô de conversa*."}]},
+{"blocks":[{"type":"heading","text":"Um programa\n*que conversa*"},{"type":"para","text":"Você escreve, ele responde por escrito, na hora."},{"type":"chat","q":"Que horas a loja abre?","a":"Olá! A loja abre às 9h, de segunda a sábado."}]},
+{"blocks":[{"type":"heading","text":"Onde ele\n*aparece*"},{"type":"para","text":"No atendimento de lojas e empresas."},{"type":"cards","items":[{"icon":"chat","title":"E na IA do WhatsApp","sub":"Ela também é um chatbot."}]}]},
+{"blocks":[{"type":"heading","text":"Do outro lado\n*não tem gente*"},{"type":"para","text":"É um programa respondendo."},{"type":"closing","text":"Por isso, às vezes *ele erra*."}]},
+{"blocks":[{"type":"heading","text":"Senha não vai\n*para o chatbot*"},{"type":"para","text":"Senha, código que chega por mensagem e número de cartão:"},{"type":"cards","items":[{"icon":"shield_lock","title":"Nunca escreva.","sub":"Na dúvida, chame alguém de confiança."}]}]},
+{"center":true,"blocks":[{"type":"heading","text":"Ouviu \"chatbot\"?\nPense *\"robô de conversa\"*","size":32},{"type":"cta","text":"Salve este post para lembrar"},{"type":"closing","text":"Uma coisa por vez. *No seu ritmo.*"}]}
+]}

@@ -1,0 +1,9 @@
+{"title":"IA com Prosa — Medo de estragar alguma coisa?","slides":[
+{"center":true,"blocks":[{"type":"heading","text":"Medo de\n*apertar errado?*","size":38},{"type":"para","text":"Conversar com a IA não estraga o celular. Arraste."}]},
+{"blocks":[{"type":"heading","text":"É só\n*uma conversa*"},{"type":"para","text":"Igual a mandar mensagem para um contato."},{"type":"chat","q":"Oi, tudo bem?","a":"Oi! Tudo ótimo. Em que posso ajudar?"}]},
+{"blocks":[{"type":"heading","text":"Errou\n*o pedido?*"},{"type":"para","text":"Escreva de novo, do seu jeito."},{"type":"closing","text":"Ela *não se ofende*."}]},
+{"blocks":[{"type":"heading","text":"A resposta\n*não serviu?*"},{"type":"para","text":"Peça outra."},{"type":"cards","items":[{"icon":"repeat","title":"Quantas vezes quiser","sub":"Ela responde de novo, sem reclamar."}]}]},
+{"blocks":[{"type":"heading","text":"Pode escrever\n*como fala*"},{"type":"para","text":"Erro de digitação ela costuma entender."},{"type":"closing","text":"Não precisa de *palavra bonita*."}]},
+{"blocks":[{"type":"heading","text":"Quer\n*parar?*"},{"type":"para","text":"É só sair da conversa."},{"type":"cards","items":[{"icon":"check","title":"Volte quando quiser","sub":"A conversa espera por você."}]}]},
+{"center":true,"blocks":[{"type":"heading","text":"Errar\n*faz parte*","size":36},{"type":"para","text":"Uma pergunta por dia já é um começo."},{"type":"cta","text":"Salve este post para ler de novo"},{"type":"closing","text":"Uma coisa por vez. *No seu ritmo.*"}]}
+]}
