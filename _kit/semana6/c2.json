@@ -1,0 +1,9 @@
+{"title":"IA com Prosa — Vergonha de perguntar?","slides":[
+{"center":true,"blocks":[{"type":"heading","text":"Vergonha de\n*perguntar?*","size":38},{"type":"para","text":"Para a IA, não existe pergunta boba. Arraste."}]},
+{"blocks":[{"type":"heading","text":"Ela não\n*ri de você*"},{"type":"para","text":"Pergunte o básico, sem constrangimento."},{"type":"chat","q":"O que é um aplicativo?","a":"Boa pergunta! Aplicativo é um programa que você usa no celular."}]},
+{"blocks":[{"type":"heading","text":"Esqueceu?\n*Pergunte de novo*"},{"type":"para","text":"Ela explica outra vez."},{"type":"cards","items":[{"icon":"repeat","title":"Sem reclamar","sub":"Quantas vezes for preciso."}]}]},
+{"blocks":[{"type":"heading","text":"No seu\n*horário*"},{"type":"para","text":"Não tem fila nem hora marcada."},{"type":"closing","text":"Pergunte *quando der vontade*."}]},
+{"blocks":[{"type":"heading","text":"Comece\n*do começo*"},{"type":"para","text":"Escreva assim:"},{"type":"chat","q":"Me explique como se eu nunca tivesse usado.","a":"Combinado! Vamos passo a passo, bem devagar."}]},
+{"blocks":[{"type":"heading","text":"Só não conte\n*segredo*"},{"type":"para","text":"Senha, código e documento:"},{"type":"cards","items":[{"icon":"shield_lock","title":"Ficam com você.","sub":"A IA não precisa deles para ajudar."}]}]},
+{"center":true,"blocks":[{"type":"heading","text":"Quem pergunta\n*aprende*","size":36},{"type":"para","text":"Faça uma pergunta hoje."},{"type":"cta","text":"Salve este post para ler de novo"},{"type":"closing","text":"Uma coisa por vez. *No seu ritmo.*"}]}
+]}

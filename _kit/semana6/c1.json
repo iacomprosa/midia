@@ -1,0 +1,125 @@
+{
+"title": "IA com Prosa — O que é prompt?",
+"slides": [
+{
+"center": true,
+"blocks": [
+{
+"type": "heading",
+"text": "O que é\n*\"prompt\"?*",
+"size": 38
+},
+{
+"type": "para",
+"text": "Palavra que aparece muito quando se fala de IA. Arraste."
+}
+]
+},
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Prompt é\n*o seu pedido*"
+},
+{
+"type": "para",
+"text": "É o que você escreve ou fala para a IA."
+},
+{
+"type": "chat",
+"q": "Me dê uma ideia de almoço.",
+"a": "Que tal arroz, feijão, frango grelhado e salada?"
+}
+]
+},
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Palavra\n*do inglês*"
+},
+{
+"type": "para",
+"text": "Fala-se \"prômpt\"."
+},
+{
+"type": "closing",
+"text": "Aqui, quer dizer *pedido*."
+}
+]
+},
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Pedido claro,\n*resposta melhor*"
+},
+{
+"type": "para",
+"text": "Diga o que quer, para quem e de que jeito."
+},
+{
+"type": "closing",
+"text": "Quanto mais claro, *melhor*."
+}
+]
+},
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Um\n*exemplo*"
+},
+{
+"type": "para",
+"text": "Em vez de \"bolo\", escreva:"
+},
+{
+"type": "chat",
+"q": "Receita de bolo simples, para 6 pessoas.",
+"a": "Claro! Bolo de fubá para 6 pessoas. Você vai precisar de..."
+}
+]
+},
+{
+"blocks": [
+{
+"type": "heading",
+"text": "Não gostou?\n*Mude o pedido*"
+},
+{
+"type": "para",
+"text": "Acrescente um detalhe e peça de novo."
+},
+{
+"type": "cards",
+"items": [
+{
+"icon": "repeat",
+"title": "Quantas vezes quiser",
+"sub": "Cada pedido traz uma resposta nova."
+}
+]
+}
+]
+},
+{
+"center": true,
+"blocks": [
+{
+"type": "heading",
+"text": "Ouviu \"prompt\"?\nPense *\"pedido\"*",
+"size": 32
+},
+{
+"type": "cta",
+"text": "Salve este post para lembrar"
+},
+{
+"type": "closing",
+"text": "Uma coisa por vez. *No seu ritmo.*"
+}
+]
+}
+]
+}
