@@ -1,3 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s6_reel1_resumo.mp3 _audios/s6_reel1_resumo.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s6_reel2_falsa-central.mp3 _audios/s6_reel2_falsa-central.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s6_reel3_sobras.mp3 _audios/s6_reel3_sobras.mp3
