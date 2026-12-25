@@ -1,0 +1,3 @@
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s7_reel1_corrigir.mp3 _audios/s7_reel1_corrigir.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s7_reel2_ipva.mp3 _audios/s7_reel2_ipva.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s7_reel3_novo-passatempo.mp3 _audios/s7_reel3_novo-passatempo.mp3
