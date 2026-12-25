@@ -1,0 +1,174 @@
+{
+ "title": "IA com Prosa — O que é algoritmo?",
+ "slides": [
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "O que é\n*\"algoritmo\"?*",
+     "size": 38
+    },
+    {
+     "type": "para",
+     "text": "Palavra que aparece muito quando se fala de internet. Arraste."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "É como uma\n*receita de bolo*"
+    },
+    {
+     "type": "para",
+     "text": "Uma lista de passos que o computador segue."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "number": "1",
+       "title": "Recebe os ingredientes"
+      },
+      {
+       "number": "2",
+       "title": "Segue os passos"
+      },
+      {
+       "number": "3",
+       "title": "Entrega o resultado"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Onde ele\n*aparece*"
+    },
+    {
+     "type": "para",
+     "text": "Ele ajuda a escolher o que você vê primeiro."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "chat",
+       "title": "Nas redes sociais",
+       "sub": "Instagram e Facebook."
+      },
+      {
+       "icon": "phone",
+       "title": "Nos vídeos",
+       "sub": "YouTube."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Como ele\n*escolhe*"
+    },
+    {
+     "type": "para",
+     "text": "Ele presta atenção no que você faz:"
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "phone",
+       "title": "O que você assiste"
+      },
+      {
+       "icon": "heart",
+       "title": "O que você curte"
+      },
+      {
+       "icon": "chat",
+       "title": "O que você comenta"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Um\n*exemplo*"
+    },
+    {
+     "type": "para",
+     "text": "Você assistiu a três vídeos de bolo."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "repeat",
+       "title": "Lá vem mais bolo",
+       "sub": "Ele entende que você gosta do assunto."
+      }
+     ]
+    },
+    {
+     "type": "closing",
+     "text": "Por isso os vídeos *se parecem tanto*."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Dá para\n*mudar*"
+    },
+    {
+     "type": "para",
+     "text": "Curta o que você quer ver mais."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "check",
+       "title": "Não gostou? Passe reto.",
+       "sub": "Comentar, até para reclamar, pode trazer mais."
+      }
+     ]
+    },
+    {
+     "type": "closing",
+     "text": "Quem ensina o algoritmo *é você*."
+    }
+   ]
+  },
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Ouviu \"algoritmo\"?\nPense *\"receita\"*",
+     "size": 32
+    },
+    {
+     "type": "cta",
+     "text": "Salve este post para lembrar"
+    },
+    {
+     "type": "closing",
+     "text": "Uma coisa por vez. *No seu ritmo.*"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,150 @@
+{
+ "title": "IA com Prosa — Nunca usei IA. Ainda dá tempo?",
+ "slides": [
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Nunca usei IA.\n*Ainda dá tempo?*",
+     "size": 38
+    },
+    {
+     "type": "para",
+     "text": "Dá, sim. Arraste."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Você não\n*está só*"
+    },
+    {
+     "type": "heading",
+     "text": "53%",
+     "size": 96
+    },
+    {
+     "type": "para",
+     "text": "das pessoas com 60 anos ou mais nunca usaram."
+    },
+    {
+     "type": "para",
+     "text": "Fonte: Observatório Febraban, junho de 2026.",
+     "size": 14
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Você já sabe\n*uma parte*"
+    },
+    {
+     "type": "para",
+     "text": "Conversar com a IA é como mandar mensagem."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "chat",
+       "title": "Escreva e envie",
+       "sub": "A resposta chega na mesma conversa."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Comece com\n*uma pergunta*"
+    },
+    {
+     "type": "para",
+     "text": "Pode ser por curiosidade:"
+    },
+    {
+     "type": "chat",
+     "q": "Por que se pula sete ondas no Ano-Novo?",
+     "a": "É um costume antigo, ligado a Iemanjá. Cada onda, um pedido."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Um pouco\n*por semana*"
+    },
+    {
+     "type": "para",
+     "text": "Não precisa aprender tudo de uma vez."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "repeat",
+       "title": "Uma coisa nova por vez",
+       "sub": "Repita até ficar à vontade."
+      }
+     ]
+    },
+    {
+     "type": "closing",
+     "text": "Sem pressa e *sem prova no fim*."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Confira o que\n*for importante*"
+    },
+    {
+     "type": "para",
+     "text": "A IA ajuda, mas também erra."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "shield_check",
+       "title": "Na dúvida, pergunte",
+       "sub": "A alguém de confiança."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Ano novo,\n*no seu ritmo*",
+     "size": 36
+    },
+    {
+     "type": "para",
+     "text": "Escolha a sua primeira pergunta."
+    },
+    {
+     "type": "cta",
+     "text": "Salve este post para começar"
+    },
+    {
+     "type": "closing",
+     "text": "Uma coisa por vez. *No seu ritmo.*"
+    }
+   ]
+  }
+ ]
+}
