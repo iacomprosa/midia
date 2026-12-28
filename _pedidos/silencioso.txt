@@ -1,0 +1,4 @@
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_narr2.mp3 _audios/silencioso_narr2.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_narr2.json _audios/silencioso_narr2.json
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_mae.mp3 _audios/silencioso_mae.mp3
+https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_mae.json _audios/silencioso_mae.json
