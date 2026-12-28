@@ -1,8 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v2_lista.mp3 _audios/livro_v2_lista.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v2_lista.json _audios/livro_v2_lista.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v3_bilhete.mp3 _audios/livro_v3_bilhete.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v3_bilhete.json _audios/livro_v3_bilhete.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v4_microfone.mp3 _audios/livro_v4_microfone.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v4_microfone.json _audios/livro_v4_microfone.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v5_senha.mp3 _audios/livro_v5_senha.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v5_senha.json _audios/livro_v5_senha.json
