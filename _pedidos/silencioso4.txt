@@ -1,4 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_narr.mp3 _audios/silencioso_narr.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_narr.json _audios/silencioso_narr.json
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_fim.mp3 _audios/silencioso_fim.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/silencioso_fim.json _audios/silencioso_fim.json
