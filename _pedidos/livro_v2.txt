@@ -1,2 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v2_lista.mp3 _audios/livro_v2_lista.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/livro_v2_lista.json _audios/livro_v2_lista.json
