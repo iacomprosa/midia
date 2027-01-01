@@ -1,3 +1,0 @@
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s8_reel1_foto.mp3 _audios/s8_reel1_foto.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s8_reel2_prova-de-vida.mp3 _audios/s8_reel2_prova-de-vida.mp3
-https://gtyzonsdoxmlagnyhgox.supabase.co/storage/v1/object/public/publicos/audios/s8_reel3_historia.mp3 _audios/s8_reel3_historia.mp3
