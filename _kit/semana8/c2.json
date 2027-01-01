@@ -1,0 +1,167 @@
+{
+ "title": "IA com Prosa — A IA lê as minhas conversas?",
+ "slides": [
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "A IA lê\n*as minhas conversas?*",
+     "size": 38
+    },
+    {
+     "type": "para",
+     "text": "Arraste."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "A resposta\n*curta*"
+    },
+    {
+     "type": "para",
+     "text": "A conversa com a sua família, ela não lê."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "shield_lock",
+       "title": "Mensagens pessoais são protegidas",
+       "sub": "Só quem está na conversa lê."
+      }
+     ]
+    },
+    {
+     "type": "para",
+     "text": "Fonte: WhatsApp, página de privacidade.",
+     "size": 14
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "O que\n*ela lê*"
+    },
+    {
+     "type": "para",
+     "text": "Só o que é enviado para ela."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "chat",
+       "title": "A conversa com a IA",
+       "sub": "O que você escreve ali vai para a Meta."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "E no grupo\n*da família?*"
+    },
+    {
+     "type": "para",
+     "text": "Ela recebe a mensagem que chama por ela:"
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "chat",
+       "title": "@Meta AI",
+       "sub": "É assim que alguém chama a IA no grupo."
+      }
+     ]
+    },
+    {
+     "type": "closing",
+     "text": "O resto da conversa, *ela não recebe*."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "O que\n*não escrever*"
+    },
+    {
+     "type": "para",
+     "text": "Na conversa com a IA, deixe de fora:"
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "shield_lock",
+       "title": "Senhas e códigos"
+      },
+      {
+       "icon": "shield_id",
+       "title": "Documentos"
+      },
+      {
+       "icon": "shield_card",
+       "title": "Dados do banco"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Uma regra\n*para guardar*"
+    },
+    {
+     "type": "para",
+     "text": "Antes de enviar, pense:"
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "check",
+       "title": "Eu contaria isso a um desconhecido?",
+       "sub": "Se não, não escreva para a IA."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Pode conversar\n*com calma*",
+     "size": 36
+    },
+    {
+     "type": "para",
+     "text": "Você escolhe o que contar."
+    },
+    {
+     "type": "cta",
+     "text": "Salve este post para lembrar"
+    },
+    {
+     "type": "closing",
+     "text": "Uma coisa por vez. *No seu ritmo.*"
+    }
+   ]
+  }
+ ]
+}

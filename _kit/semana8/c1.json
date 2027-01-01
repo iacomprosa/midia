@@ -1,0 +1,168 @@
+{
+ "title": "IA com Prosa — O que é IA generativa?",
+ "slides": [
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "IA generativa?\n*É a que cria.*",
+     "size": 38
+    },
+    {
+     "type": "para",
+     "text": "Arraste."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "\"Generativa\"\nvem de *gerar*"
+    },
+    {
+     "type": "para",
+     "text": "Gerar é criar."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "chat",
+       "title": "Você pede",
+       "sub": "Com as suas palavras."
+      },
+      {
+       "icon": "lamp",
+       "title": "Ela faz",
+       "sub": "Na hora."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "O que\n*ela cria*"
+    },
+    {
+     "type": "para",
+     "text": "Depende do que você pede:"
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "mail",
+       "title": "Texto",
+       "sub": "Uma mensagem, uma história."
+      },
+      {
+       "icon": "lamp",
+       "title": "Desenho",
+       "sub": "De uma cena que você descreve."
+      },
+      {
+       "icon": "phone",
+       "title": "Música e vídeo",
+       "sub": "Em programas próprios para isso."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Um\n*exemplo*"
+    },
+    {
+     "type": "para",
+     "text": "Você pede, ela escreve:"
+    },
+    {
+     "type": "chat",
+     "q": "Faça um versinho sobre café.",
+     "a": "Café quentinho na mesa,<br>cheiro bom pela janela.<br>A conversa fica acesa,<br>e a tarde fica mais bela."
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Como ela\n*aprendeu*"
+    },
+    {
+     "type": "para",
+     "text": "Com muitos exemplos prontos."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "book",
+       "title": "Viu muitos textos e imagens"
+      },
+      {
+       "icon": "repeat",
+       "title": "Percebeu o que se repete"
+      },
+      {
+       "icon": "lamp",
+       "title": "Monta algo novo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Criar\n*não é saber*"
+    },
+    {
+     "type": "para",
+     "text": "Às vezes, ela inventa uma informação."
+    },
+    {
+     "type": "cards",
+     "items": [
+      {
+       "icon": "shield_check",
+       "title": "Confira o que for importante",
+       "sub": "Com uma fonte de confiança."
+      }
+     ]
+    },
+    {
+     "type": "closing",
+     "text": "Versinho, ela inventa. *Notícia, confira.*"
+    }
+   ]
+  },
+  {
+   "center": true,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Ouviu \"generativa\"?\nPense *\"que cria\"*",
+     "size": 32
+    },
+    {
+     "type": "cta",
+     "text": "Salve este post para lembrar"
+    },
+    {
+     "type": "closing",
+     "text": "Uma coisa por vez. *No seu ritmo.*"
+    }
+   ]
+  }
+ ]
+}
